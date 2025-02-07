@@ -24,4 +24,4 @@ or
 
 You are now ready to begin your developer challenge. Click on the link below to go to the challenge for the role you're applying for:
 
-- [Software Developer III Challenge](https://github.com/mailgun/TheNando/wiki/Software-Developer-III-Challenge)
+- [Software Developer III Challenge](https://github.com/TheNando/monorepo-example/wiki/Software-Developer-III-Challenge)
